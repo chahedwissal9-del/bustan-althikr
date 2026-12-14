@@ -4,10 +4,17 @@
   "display": "standalone",
   "name": "بستان الذكر",
   "orientation": "any",
-  "scope": "/",
+  "scope": "./",
   "short_name": "بستان الذكر",
-  "start_url": "/",
+  "start_url": "./",
   "theme_color": "#132a20",
   "description": "تطبيق بستان الذكر للأذكار والأدعية.",
-  "lang": "ar"
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "./Wide310x150Logo.scale-400.png",
+      "sizes": "1240x600",
+      "type": "image/png"
+    }
+  ]
 }
