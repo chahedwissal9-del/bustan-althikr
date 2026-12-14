@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>بستان الذكر</title>
+<meta name="claude:search" content="موقع إسلامي عائلي بالعربية هدية للأب: أدعية القرآن الكريم، أحاديث نبوية، قصص الأنبياء، ختمة جماعية للعائلة وعداد أذكار، مع إهداء من ابنة إلى أبيها وأدعية كثيرة منظمة بالرحمة والمغفرة لجدها المتوفى. بألوان خضراء وذهبية هادئة وخط كبير.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#eef3ee;--card:#fbfdfb;--ink:#1c2a26;--mute:#566660;--green:#14463a;--gold:#a87a1c;--line:#cfdcd2;--on-green:#f3f7f1;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0e1a17;--card:#15251f;--ink:#e8efe9;--mute:#9db0a7;--green:#7fc5a8;--gold:#e0b45a;--line:#27403a;--on-green:#0e1a17}}
+:root[data-theme="dark"]{--bg:#0e1a17;--card:#15251f;--ink:#e8efe9;--mute:#9db0a7;--green:#7fc5a8;--gold:#e0b45a;--line:#27403a;--on-green:#0e1a17}
+html{scroll-padding-top:70px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 19px/1.9 Tajawal,"Segoe UI",Tahoma,sans-serif}
+.ar{font-family:Amiri,"Traditional Arabic",serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:6px;overflow-x:auto;padding:8px 14px}
+nav a{white-space:nowrap;color:var(--ink);text-decoration:none;padding:6px 14px;border-radius:20px;font-weight:500}
+nav a:hover,nav a:focus-visible{background:var(--green);color:var(--on-green);outline:none}
+header{background:var(--green);color:var(--on-green);text-align:center;padding:56px 20px 48px}
+header h1{font:700 clamp(40px,9vw,72px)/1.2 Amiri,serif;margin:0 0 6px}
+header .bism{font:400 26px Amiri,serif;opacity:.9}
+.ded{max-width:640px;margin:22px auto 0;font:400 clamp(20px,4vw,26px)/1.9 Amiri,serif;border-top:1px solid color-mix(in srgb,var(--on-green) 35%,transparent);padding-top:18px}
+.ded b{color:#f0cd7e}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .ded b{color:#8a5f0c}}
+main{max-width:860px;margin:0 auto;padding:0 18px}
+section{padding:46px 0 10px}
+h2{font:700 34px/1.4 Amiri,serif;color:var(--green);margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px 22px;margin:0 0 14px}
+.verse{font:400 28px/2.1 Amiri,serif}
+.ref{color:var(--gold);font-weight:700;font-size:17px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}
+button,select,input{font:inherit;color:var(--ink)}
+.tag,.btn{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:4px 16px;cursor:pointer}
+.tag[aria-pressed="true"],.btn.p{background:var(--green);color:var(--on-green);border-color:var(--green)}
+.btn{border-radius:8px;padding:6px 16px}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+details.card summary{cursor:pointer;font:700 24px Amiri,serif;color:var(--green)}
+details.card p{margin:10px 0 4px}
+.quran{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.quran a{display:block;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+.quran a:hover{border-color:var(--gold)}
+.quran strong{font:700 24px Amiri,serif;color:var(--green);display:block}
+.juz{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.j{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:16px}
+.j.done{background:var(--green);color:var(--on-green);border-color:var(--green)}
+.j.done select{background:transparent;color:inherit}
+.j select{width:100%;background:var(--card);border:1px solid var(--line);border-radius:6px;margin:4px 0;font-size:15px}
+.j label{display:flex;gap:6px;align-items:center;cursor:pointer}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 16px}
+input[type=text]{flex:1;min-width:180px;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:6px 12px}
+.count{display:block;margin:14px auto;width:190px;height:190px;border-radius:50%;border:6px solid var(--gold);background:var(--card);cursor:pointer;font:700 64px Amiri,serif;color:var(--green)}
+.count:active{transform:scale(.97)}
+footer{margin-top:50px;background:var(--green);color:var(--on-green);text-align:center;padding:34px 20px 40px}
+footer .ded{margin-top:0;border:0;padding:0}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+<nav aria-label="الأقسام"><a href="#parents">دعاء لأبي</a><a href="#grandpa">دعاء لجدي</a><a href="#quran">المصحف</a><a href="#duas">أدعية القرآن</a><a href="#hadith">الأحاديث</a><a href="#prophets">قصص الأنبياء</a><a href="#khatma">ختمة العائلة</a><a href="#dhikr">عداد الذكر</a></nav>
+
+<header>
+<div class="bism">بسم الله الرحمن الرحيم</div>
+<h1>بستان الذكر</h1>
+<div class="ded">هدية من <b id="s1">شهد</b> إلى أبيها الغالي <b id="f1">عبد الجليل</b> <br>حفظه الله ورعاه وبارك في عمره وعمله</div>
+</header>
+
+<main>
+<section id="parents">
+<h2>دعاء لأبي</h2>
+<p class="sub">هذا الموقع هدية حبّ ووفاء، وهذه الأدعية أرفعها لأبي كل يوم.</p>
+<div class="card" style="border-color:var(--gold)"><div class="verse">﴿ رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا ﴾</div><div class="ref">الإسراء: 24</div></div>
+<div class="card"><div class="verse">﴿ رَبِّ أَوْزِعْنِي أَنْ أَشْكُرَ نِعْمَتَكَ الَّتِي أَنْعَمْتَ عَلَيَّ وَعَلَىٰ وَالِدَيَّ وَأَنْ أَعْمَلَ صَالِحًا تَرْضَاهُ ﴾</div><div class="ref">النمل: 19</div></div>
+<div class="card"><div class="verse">﴿ رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ ﴾</div><div class="ref">إبراهيم: 41</div></div>
+<div class="card"><div class="verse" style="font-size:25px">اللهمَّ احفظ أبي عبد الجليل، وأطِل عمره على طاعتك وأحسن عمله، وألبسه ثوب الصحة والعافية، وارزقه السعادة في الدنيا والآخرة، واجزه عنّي خير الجزاء.</div><div class="ref">دعاء من القلب</div></div>
+</section>
+<section id="grandpa">
+<h2>أدعية لجدي محمد رحمه الله</h2>
+<p class="sub">أدعية بالرحمة والمغفرة والثبات والجنة، مرتبة في سبعة أبواب، فاختر الباب الذي تريد. ما كان مأخوذاً من القرآن أو السنة ذكرتُ مصدره، وما كُتب «من القلب» فهو دعاء عام من الأبناء والأحفاد.</p>
+<div class="tags" id="gTags"></div>
+<div id="gList"></div>
+</section>
+<section id="quran">
+<h2>المصحف الشريف</h2>
+<p class="sub">فهرس سور القرآن الكريم الـ114 للرجوع إليها بسهولة، وكل سورة تفتح نصها على موقع القرآن الكريم إن أردتم المراجعة.</p>
+<div class="row"><input type="text" id="qs" placeholder="ابحث عن سورة، مثل: الكهف"></div>
+<div class="quran" id="qlist"></div>
+</section>
+
+<section id="duas">
+<h2>أدعية من القرآن الكريم</h2>
+<p class="sub">اختر موضوعاً لتظهر الأدعية المناسبة.</p>
+<div class="tags" id="duaTags"></div>
+<div id="duaList"></div>
+</section>
+
+<section id="hadith">
+<h2>من الأحاديث النبوية</h2>
+<div class="card" style="border-color:var(--gold)"><div class="ref">حديث اليوم</div><div class="verse" id="hod"></div></div>
+<div id="hList"></div>
+</section>
+
+<section id="prophets">
+<h2>قصص الأنبياء</h2>
+<p class="sub">اضغط على اسم النبي لتقرأ قصته والعبرة منها.</p>
+<div id="pList"></div>
+</section>
+
+<section id="khatma">
+<h2>ختمة العائلة</h2>
+<p class="sub">أضيفوا أسماء أفراد العائلة، ثم وزّعوا الأجزاء الثلاثين وعلّموا ما تم إنجازه. يُحفظ التقدّم على هذا الجهاز.</p>
+<div class="row"><input type="text" id="mem" placeholder="الأسماء مفصولة بفاصلة: أبي، أحمد، محمد"><button class="btn p" id="saveMem">حفظ الأسماء</button></div>
+<p id="prog" class="ref"></p>
+<div class="juz" id="juz"></div>
+<div class="row" style="margin-top:14px"><button class="btn" id="resetK">بدء ختمة جديدة</button></div>
+</section>
+
+<section id="dhikr">
+<h2>عداد الذكر</h2>
+<div class="card" style="text-align:center">
+<select id="dsel" class="btn"><option>سبحان الله</option><option>الحمد لله</option><option>الله أكبر</option><option>لا إله إلا الله</option><option>أستغفر الله</option><option>اللهم صلّ وسلّم على نبينا محمد</option></select>
+<div class="verse" id="dname" style="margin-top:10px">سبحان الله</div>
+<button class="count" id="cnt" aria-label="اضغط للعدّ">0</button>
+<button class="btn" id="cz">تصفير العداد</button>
+</div>
+</section>
+
+<section id="ded">
+<h2>تعديل الإهداء</h2>
+<div class="card">
+<div class="row"><input type="text" id="inS" placeholder="اسمك"><input type="text" id="inF" placeholder="اسم الأب"></div>
+<button class="btn p" id="saveD">حفظ الإهداء</button>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="ded">اللهم احفظ أبي <b id="f2">عبد الجليل</b>، وأطل عمره على طاعتك وارزقه الصحة والعافية<br>من ابنته <b id="s2">شهد</b>، واجمعنا به في جنات النعيم</div>
+</footer>
+
+<script>
+const $=id=>document.getElementById(id);
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+
+/* الإهداء */
+function names(){const n=store.get('names',{s:'شهد',f:'عبد الجليل'});['s1','s2'].forEach(i=>$(i).textContent=n.s);['f1','f2'].forEach(i=>$(i).textContent=n.f);$('inS').value=n.s;$('inF').value=n.f}
+$('saveD').onclick=()=>{store.set('names',{s:$('inS').value.trim()||'شهد',f:$('inF').value.trim()||'عبد الجليل'});names();scrollTo({top:0,behavior:'smooth'})};
+names();
+
+/* الأدعية */
+const duas=[
+["رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الْآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ","البقرة: 201","الدنيا والآخرة"],
+["رَّبِّ ارْحَمْهُمَا كَمَا رَبَّيَانِي صَغِيرًا","الإسراء: 24","الوالدين"],
+["رَبَّنَا اغْفِرْ لِي وَلِوَالِدَيَّ وَلِلْمُؤْمِنِينَ يَوْمَ يَقُومُ الْحِسَابُ","إبراهيم: 41","الوالدين"],
+["رَبَّنَا هَبْ لَنَا مِنْ أَزْوَاجِنَا وَذُرِّيَّاتِنَا قُرَّةَ أَعْيُنٍ وَاجْعَلْنَا لِلْمُتَّقِينَ إِمَامًا","الفرقان: 74","الأهل والذرية"],
+["رَبِّ اشْرَحْ لِي صَدْرِي وَيَسِّرْ لِي أَمْرِي","طه: 25-26","الدنيا والآخرة"],
+["رَبِّ زِدْنِي عِلْمًا","طه: 114","العلم"],
+["رَبَّنَا لَا تُزِغْ قُلُوبَنَا بَعْدَ إِذْ هَدَيْتَنَا وَهَبْ لَنَا مِن لَّدُنكَ رَحْمَةً ۚ إِنَّكَ أَنتَ الْوَهَّابُ","آل عمران: 8","الهداية"],
+["رَبَّنَا لَا تُؤَاخِذْنَا إِن نَّسِينَا أَوْ أَخْطَأْنَا","البقرة: 286","المغفرة"],
+["لَّا إِلَٰهَ إِلَّا أَنتَ سُبْحَانَكَ إِنِّي كُنتُ مِنَ الظَّالِمِينَ","الأنبياء: 87","الكرب"]
+];
+let cat='الكل';
+function drawDuas(){const cats=['الكل',...new Set(duas.map(d=>d[2]))];
+$('duaTags').innerHTML='';cats.forEach(c=>{const b=document.createElement('button');b.className='tag';b.textContent=c;b.setAttribute('aria-pressed',c===cat);b.onclick=()=>{cat=c;drawDuas()};$('duaTags').append(b)});
+$('duaList').innerHTML='';duas.filter(d=>cat==='الكل'||d[2]===cat).forEach(d=>{const c=document.createElement('div');c.className='card';
+c.innerHTML='<div class="verse">﴿ '+d[0]+' ﴾</div><div class="ref">'+d[1]+'</div>';
+const b=document.createElement('button');b.className='btn';b.textContent='نسخ الدعاء';b.onclick=()=>{const t='﴿ '+d[0]+' ﴾ ('+d[1]+')';(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>b.textContent='تم النسخ').catch(()=>b.textContent='تعذّر النسخ')};c.append(b);$('duaList').append(c)})}
+drawDuas();
+
+/* الأحاديث */
+const had=[
+["إِنَّمَا الْأَعْمَالُ بِالنِّيَّاتِ، وَإِنَّمَا لِكُلِّ امْرِئٍ مَا نَوَى","متفق عليه"],
+["إِذَا مَاتَ الْإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلَّا مِنْ ثَلَاثَةٍ: إِلَّا مِنْ صَدَقَةٍ جَارِيَةٍ، أَوْ عِلْمٍ يُنْتَفَعُ بِهِ، أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ","رواه مسلم"],
+["مَنْ دَلَّ عَلَى خَيْرٍ فَلَهُ مِثْلُ أَجْرِ فَاعِلِهِ","رواه مسلم"],
+["لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ","متفق عليه"],
+["مَنْ كَانَ يُؤْمِنُ بِاللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ","متفق عليه"],
+["الدِّينُ النَّصِيحَةُ","رواه مسلم"]
+];
+const fmt=h=>'«'+h[0]+'»<div class="ref">'+h[1]+'</div>';
+$('hod').innerHTML=fmt(had[Math.floor(Date.now()/864e5)%had.length]);
+$('hList').innerHTML=had.map(h=>'<div class="card"><div class="verse" style="font-size:24px">'+fmt(h)+'</div></div>').join('');
+
+/* قصص الأنبياء */
+const pr=[
+["آدم عليه السلام","أول البشر، خلقه الله بيده وأسجد له الملائكة وأسكنه الجنة. أخطأ بالأكل من الشجرة فتاب إلى الله فتاب عليه، ثم أُنزل إلى الأرض ليعمرها.","العبرة: الخطأ طبيعة البشر، والتوبة هي الطريق إلى الله."],
+["نوح عليه السلام","دعا قومه ألف سنة إلا خمسين عاماً بصبر عجيب. أمره الله ببناء السفينة، فنجا هو ومن آمن معه وأغرق الله المكذبين بالطوفان.","العبرة: الصبر على الدعوة، والنجاة لمن تمسك بالإيمان."],
+["إبراهيم عليه السلام","خليل الله، حطّم أصنام قومه وأُلقي في النار فجعلها الله برداً وسلاماً. ابتُلي بذبح ابنه إسماعيل فأسلما لأمر الله، ثم بنى الكعبة مع ابنه.","العبرة: التسليم لله والثقة بحكمته."],
+["يوسف عليه السلام","حسده إخوته فألقوه في البئر، وبيع في مصر وسُجن ظلماً، ثم صار عزيز مصر. عفا عن إخوته وجمع الله شمل الأسرة.","العبرة: العفو عند المقدرة، والصبر الجميل يعقبه الفرج."],
+["موسى عليه السلام","وُلد في زمن فرعون ونشأ في قصره بتدبير الله. بعثه الله إلى فرعون وبني إسرائيل، وشق له البحر فنجا وأغرق الله فرعون وجنوده.","العبرة: الله ينصر عباده المؤمنين مهما عظم الطغيان."],
+["عيسى عليه السلام","وُلد من مريم العذراء بكلمة من الله، وتكلم في المهد، وأيده الله بالمعجزات بإذنه كإحياء الموتى وإبراء الأكمه والأبرص، ودعا إلى عبادة الله وحده.","العبرة: قدرة الله لا حدود لها، ودعوة الأنبياء واحدة هي التوحيد."],
+["محمد صلى الله عليه وسلم","خاتم الأنبياء، وُلد في مكة يتيماً، وبُعث بالقرآن في الأربعين، وصبر على أذى قومه، ثم هاجر إلى المدينة وأقام دولة العدل والرحمة، وأتم الله به الرسالة.","العبرة: الأخلاق الكريمة والرحمة سبيل نشر الخير."]
+];
+$('pList').innerHTML=pr.map(p=>'<details class="card"><summary>'+p[0]+'</summary><p>'+p[1]+'</p><p class="ref">'+p[2]+'</p></details>').join('');
+
+/* ختمة العائلة */
+let K=store.get('khatma',{members:[],juz:{}});
+$('mem').value=K.members.join('، ');
+$('saveMem').onclick=()=>{K.members=$('mem').value.split(/[,،]/).map(s=>s.trim()).filter(Boolean);store.set('khatma',K);drawK()};
+$('resetK').onclick=()=>{if($('resetK').dataset.sure){K.juz={};store.set('khatma',K);$('resetK').textContent='بدء ختمة جديدة';delete $('resetK').dataset.sure;drawK()}else{$('resetK').dataset.sure=1;$('resetK').textContent='اضغط مرة أخرى للتأكيد'}};
+function drawK(){const box=$('juz');box.innerHTML='';let n=0;
+for(let i=1;i<=30;i++){const s=K.juz[i]||{};if(s.d)n++;
+const d=document.createElement('div');d.className='j'+(s.d?' done':'');
+const sel=document.createElement('select');sel.setAttribute('aria-label','قارئ الجزء '+i);
+sel.innerHTML='<option value="">— لم يُوزَّع —</option>'+K.members.map(m=>'<option'+(s.m===m?' selected':'')+'>'+m+'</option>').join('');
+sel.onchange=()=>{K.juz[i]={...K.juz[i],m:sel.value};store.set('khatma',K)};
+const lb=document.createElement('label');const cb=document.createElement('input');cb.type='checkbox';cb.checked=!!s.d;
+cb.onchange=()=>{K.juz[i]={...K.juz[i],d:cb.checked};store.set('khatma',K);drawK()};
+lb.append(cb,'الجزء '+i);d.append(lb,sel);box.append(d)}
+$('prog').textContent=n===30?'ما شاء الله! تمّت الختمة، تقبّل الله منكم':'أُنجز '+n+' من 30 جزءاً'}
+drawK();
+
+/* فهرس السور */
+const sw='الفاتحة،البقرة،آل عمران،النساء،المائدة،الأنعام،الأعراف،الأنفال،التوبة،يونس،هود،يوسف،الرعد،إبراهيم،الحجر،النحل،الإسراء،الكهف،مريم،طه،الأنبياء،الحج،المؤمنون،النور،الفرقان،الشعراء،النمل،القصص،العنكبوت،الروم،لقمان،السجدة،الأحزاب،سبأ،فاطر،يس،الصافات،ص،الزمر،غافر،فصلت،الشورى،الزخرف،الدخان،الجاثية،الأحقاف،محمد،الفتح،الحجرات،ق،الذاريات،الطور،النجم،القمر،الرحمن،الواقعة،الحديد،المجادلة،الحشر،الممتحنة،الصف،الجمعة،المنافقون،التغابن،الطلاق،التحريم،الملك،القلم،الحاقة،المعارج،نوح،الجن،المزمل،المدثر،القيامة،الإنسان،المرسلات،النبأ،النازعات،عبس،التكوير،الانفطار،المطففين،الانشقاق،البروج،الطارق،الأعلى،الغاشية،الفجر،البلد،الشمس،الليل،الضحى،الشرح،التين،العلق،القدر،البينة،الزلزلة،العاديات،القارعة،التكاثر،العصر،الهمزة،الفيل،قريش،الماعون،الكوثر،الكافرون،النصر،المسد،الإخلاص،الفلق،الناس'.split('،');
+function drawQ(){const q=$('qs').value.trim();$('qlist').innerHTML=sw.map((n,i)=>[n,i+1]).filter(x=>!q||x[0].includes(q)).map(x=>'<a href="https://quran.com/ar/'+x[1]+'" target="_blank" rel="noopener"><strong>سورة '+x[0]+'</strong>رقم '+x[1]+'</a>').join('')||'<p class="sub">لا توجد سورة بهذا الاسم.</p>'}
+$('qs').oninput=drawQ;drawQ();
+
+/* أدعية الجد */
+const H='من القلب',N='مأخوذ من دعاء النبي ﷺ للميت، رواه مسلم';
+const gd=[
+['اللهم اغفر لجدي محمد وارحمه وعافه واعف عنه',N,'المغفرة'],
+['اللهم اغفر لحيّنا وميّتنا، وشاهدنا وغائبنا، وصغيرنا وكبيرنا، وذكرنا وأنثانا','رواه أبو داود والترمذي','المغفرة'],
+['رَّبِّ اغْفِرْ وَارْحَمْ وَأَنتَ خَيْرُ الرَّاحِمِينَ','المؤمنون: 118','المغفرة'],
+['رَبَّنَا اغْفِرْ لَنَا وَلِإِخْوَانِنَا الَّذِينَ سَبَقُونَا بِالْإِيمَانِ وَلَا تَجْعَلْ فِي قُلُوبِنَا غِلًّا لِّلَّذِينَ آمَنُوا رَبَّنَا إِنَّكَ رَءُوفٌ رَّحِيمٌ','الحشر: 10','المغفرة'],
+['وَاعْفُ عَنَّا وَاغْفِرْ لَنَا وَارْحَمْنَا ۚ أَنتَ مَوْلَانَا','البقرة: 286','المغفرة'],
+['اللهم اغفر لجدي محمد مغفرةً تمحو بها ذنوبه وخطاياه',H,'المغفرة'],
+['اللهم اغفر له ما قدّم وما أخّر، وما أسرّ وما أعلن',H,'المغفرة'],
+['اللهم ارحم جدي محمداً رحمةً واسعة تُنسيه بها كل وحشة',H,'الرحمة'],
+['رَبَّنَا آتِنَا مِن لَّدُنكَ رَحْمَةً وَهَيِّئْ لَنَا مِنْ أَمْرِنَا رَشَدًا','الكهف: 10','الرحمة'],
+['اللهم عامله بما أنت أهله، ولا تعامله بما هو أهله، يا أرحم الراحمين',H,'الرحمة'],
+['اللهم لا تحرمنا أجره ولا تفتنا بعده، واغفر لنا وله','مأخوذ من دعاء النبي ﷺ، رواه أبو داود وابن ماجه','الرحمة'],
+['اللهم افسح لجدي محمد في قبره ونوّر له فيه','مأخوذ من دعاء النبي ﷺ لأبي سلمة، رواه مسلم','القبر'],
+['اللهم اجعل قبر جدي محمد روضةً من رياض الجنة، ولا تجعله حفرةً من حفر النار',H,'القبر'],
+['اللهم آنس وحشته، وارحم غربته، وأنزل عليه السكينة في قبره',H,'القبر'],
+['اللهم أعذه من عذاب القبر وعذاب النار',N,'القبر'],
+['اللهم قِه فتنة القبر وعذاب النار، وأنت أهل الوفاء والحق، فاغفر له وارحمه إنك أنت الغفور الرحيم','رواه أبو داود وابن ماجه','القبر'],
+['اللهم أكرم نُزُله ووسّع مُدخله',N,'الجنة'],
+['اللهم أبدله داراً خيراً من داره، وأهلاً خيراً من أهله',N,'الجنة'],
+['اللهم ارفع درجته في المهديين، واخلفه في عَقِبه في الغابرين','مأخوذ من دعاء النبي ﷺ لأبي سلمة، رواه مسلم','الجنة'],
+['اللهم أدخله الجنة من غير حساب ولا سابقة عذاب',H,'الجنة'],
+['اللهم أنزله منازل الصديقين والشهداء والصالحين، وحسن أولئك رفيقاً',H,'الجنة'],
+['اللهم اجعله في الفردوس الأعلى من الجنة',H,'الجنة'],
+['رَبَّنَا وَأَدْخِلْهُمْ جَنَّاتِ عَدْنٍ الَّتِي وَعَدتَّهُمْ وَمَن صَلَحَ مِنْ آبَائِهِمْ وَأَزْوَاجِهِمْ وَذُرِّيَّاتِهِمْ ۚ إِنَّكَ أَنتَ الْعَزِيزُ الْحَكِيمُ','غافر: 8','الجنة'],
+['اللهم اغسله بالماء والثلج والبرد، ونقّه من الخطايا كما يُنقّى الثوب الأبيض من الدنس',N,'النجاة من النار'],
+['رَبَّنَا إِنَّنَا آمَنَّا فَاغْفِرْ لَنَا ذُنُوبَنَا وَقِنَا عَذَابَ النَّارِ','آل عمران: 16','النجاة من النار'],
+['رَبَّنَا فَاغْفِرْ لَنَا ذُنُوبَنَا وَكَفِّرْ عَنَّا سَيِّئَاتِنَا وَتَوَفَّنَا مَعَ الْأَبْرَارِ','آل عمران: 193','النجاة من النار'],
+['رَبَّنَا وَسِعْتَ كُلَّ شَيْءٍ رَّحْمَةً وَعِلْمًا فَاغْفِرْ لِلَّذِينَ تَابُوا وَاتَّبَعُوا سَبِيلَكَ وَقِهِمْ عَذَابَ الْجَحِيمِ','غافر: 7','النجاة من النار'],
+['اللهم ثبّت جدي محمداً عند السؤال، وثبّته بالقول الثابت','من هدي النبي ﷺ بعد الدفن (سؤال التثبيت)، رواه أبو داود','الثبات والحساب'],
+['اللهم حاسبه حساباً يسيراً، وثقّل بالحسنات ميزانه',H,'الثبات والحساب'],
+['رَبَّنَا وَآتِنَا مَا وَعَدتَّنَا عَلَىٰ رُسُلِكَ وَلَا تُخْزِنَا يَوْمَ الْقِيَامَةِ ۗ إِنَّكَ لَا تُخْلِفُ الْمِيعَادَ','آل عمران: 194','الثبات والحساب'],
+['اللهم أظلّه في ظل عرشك يوم لا ظل إلا ظلك',H,'الثبات والحساب'],
+['اللهم اجعل ما قدّمه جدي محمد من عمل صالح نوراً له في قبره وثقلاً في ميزانه',H,'الأعمال والذرية'],
+['اللهم تقبّل منه صلاته وصيامه وصدقاته وسائر أعماله الصالحة',H,'الأعمال والذرية'],
+['اللهم اجعلنا ذريةً صالحة تدعو له، وصدقةً جارية تصل إليه',H,'الأعمال والذرية'],
+['اللهم اجعل ما نقرؤه ونتصدق به وندعو به في ميزان حسناته',H,'الأعمال والذرية'],
+['اللهم اجمعنا به في جنات النعيم مع النبيين والصديقين والشهداء والصالحين',H,'الأعمال والذرية']
+];
+(function(){let c='الكل';const T=$('gTags'),L=$('gList');function draw(){T.innerHTML='';['الكل',...new Set(gd.map(d=>d[2]))].forEach(x=>{const b=document.createElement('button');b.className='tag';b.textContent=x;b.setAttribute('aria-pressed',x===c);b.onclick=()=>{c=x;draw()};T.append(b)});L.innerHTML='';gd.filter(d=>c==='الكل'||d[2]===c).forEach(d=>{const q=/:\s*\d/.test(d[1]);const e=document.createElement('div');e.className='card';e.innerHTML='<div class="verse" style="font-size:'+(q?28:25)+'px">'+(q?'﴿ '+d[0]+' ﴾':d[0])+'</div><div class="ref">'+d[1]+'</div>';L.append(e)})}draw()})();
+
+/* العداد */
+let c=store.get('count',0);$('cnt').textContent=c;
+$('cnt').onclick=()=>{c++;$('cnt').textContent=c;store.set('count',c)};
+$('cz').onclick=()=>{c=0;$('cnt').textContent=0;store.set('count',0)};
+$('dsel').onchange=()=>{$('dname').textContent=$('dsel').value;c=0;$('cnt').textContent=0;store.set('count',0)};
+</script>
+</body>
+</html>
