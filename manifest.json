@@ -1,12 +1,13 @@
 {
-  "background_color": "#85c7ac",
-  "dir": "ltr",
+  "name": "القرآن والأدعية",
+  "short_name": "القرآن",
+  "start_url": "index.html",
   "display": "standalone",
-  "name": "بستان الذكر",
-  "orientation": "any",
-  "scope": "/",
-  "short_name": "بستان الذكر",
-  "start_url": "/",
-  "theme_color": "#132a20",
-  "description": "تطبيق بستان الذكر للأذكار والأدعية."
+  "background_color": "#f7f9f6",
+  "theme_color": "#1b5e3b",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    { "src": "icons/icon-192.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
 }
